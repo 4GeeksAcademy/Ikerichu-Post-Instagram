@@ -1,3 +1,7 @@
+p{
+    font-family: "Bitcount Grid Double", system-ui; 
+}
+
 .post {
     width: 600px;
     height: 800px;
